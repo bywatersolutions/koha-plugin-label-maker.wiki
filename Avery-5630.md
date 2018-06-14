@@ -1,6 +1,7 @@
 Template:
 
-`[% FOREACH item IN items %]
+```
+[% FOREACH item IN items %]
     [% IF loop.index % 30 == 0 %]
         [% SET label_index = 1 %]
         [% UNLESS loop.first %]
@@ -24,4 +25,5 @@ Template:
     </div>
     [% IF loop.last %]</span>[% END %]
     [% SET label_index = label_index + 1 %]
-[% END %]`
+[% END %]
+```
